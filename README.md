@@ -143,5 +143,7 @@ The `firmware/main.c` file uses ST's HAL and BSP. It is not the complete project
 - Keep the alarm active until a manual reset.
 - Validate under real operating conditions.
 
+## Limitations and next steps
+
 ### Author
 Roberto L. Stefan — Electrical Engineer
