@@ -144,6 +144,5 @@ The `firmware/main.c` file uses ST's HAL and BSP. It is not the complete project
 - Validate under real operating conditions.
 
 ## 
-
 ### Author
 Roberto L. Stefan — Electrical Engineer
