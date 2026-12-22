@@ -74,7 +74,7 @@ O arquivo `firmware/main.c` usa a HAL e o BSP da ST. Ele não é o projeto compl
 - Validar em condições reais de operação.
 
 #
-## Autor :
+### Autor :
 Roberto L. Stefan - Engenheiro Eletricista
 
 ---
