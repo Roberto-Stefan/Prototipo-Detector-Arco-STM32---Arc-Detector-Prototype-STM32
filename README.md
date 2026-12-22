@@ -1,5 +1,7 @@
 # Detecção de faíscas e arcos elétricos com fibra óptica e STM32
 
+🇺🇸 [English version](#english-version)
+
 > **⚠️ AVISO:** este é um protótipo experimental e acadêmico, testado apenas com luz simulada. **Não o utilize para monitorar ou proteger redes e painéis elétricos reais.** Ele não substitui dispositivos de proteção certificados. Qualquer conclusão sobre seu desempenho depende de ensaios em laboratórios certificados.
 
 Protótipo experimental que detecta a luz de faíscas e arcos em painéis elétricos, usando fibra óptica polimérica (PMMA), fotodiodo BPW34 e a placa NUCLEO-G474RE.
@@ -63,3 +65,73 @@ O arquivo `firmware/main.c` usa a HAL e o BSP da ST. Ele não é o projeto compl
 - Capturar pulsos curtos (ADC com DMA ou Analog Watchdog), pois hoje há um intervalo de 10 ms entre as leituras.
 - Manter o alarme ativo até um reset manual.
 - Validar em condições reais de operação.
+
+---
+
+## English version
+
+# Electric Spark and Arc Detection Using Optical Fiber and STM32
+
+> **⚠️ WARNING:** this is an experimental academic prototype, tested only with simulated light. **Do not use it to monitor or protect real electrical grids or panels.** It does not replace certified protection devices. Any conclusion about its performance depends on testing in certified laboratories.
+
+Experimental prototype that detects light from sparks and arcs in electrical panels, using polymer optical fiber (PMMA), a BPW34 photodiode and the NUCLEO-G474RE board.
+
+## Demonstration
+
+Video: *(paste the link here)*
+
+## Prototype
+
+![Optical fiber placement on the component](images/fibra-no-componente.png)
+
+![Breadboard assembly with the NUCLEO-G474RE](images/montagem-protoboard.png)
+
+## Tests
+
+The tests were carried out in a laboratory, with an external light source simulating sparks in both sections.
+
+| Section 1 | Section 2 |
+|---|---|
+| ![Detection in Section 1](images/deteccao-secao1.png) | ![Detection in Section 2](images/deteccao-secao2.png) |
+
+The video shows one section. The `main.c` file in this repository reads one section.
+
+## How it works
+
+The fiber, with parts of its jacket removed, captures light from the side and guides it to the BPW34. The STM32 reads the signal through the ADC and turns on the visual indicator.
+
+```mermaid
+flowchart TD
+    A[ADC initialization and calibration] --> B[Average of 16 readings]
+    B --> C{Indicator off and reading < 3934?}
+    C -- Yes --> D[Set PB5]
+    C -- No --> E{Indicator on and reading > 3944?}
+    E -- Yes --> F[Reset PB5]
+    E -- No --> G[Wait 10 ms]
+    D --> G
+    F --> G
+    G --> B
+```
+
+## Hardware
+
+- NUCLEO-G474RE
+- Two BPW34 photodiodes, one per section
+- PMMA optical fiber
+- Indicator LEDs per section (in `main.c`, output on PB5)
+- Sensor signal on PA0 (ADC1_IN1)
+
+## Firmware
+
+The `firmware/main.c` file uses ST's HAL and BSP. It is not the complete project: to build it, create a project for the NUCLEO-G474RE with the BSP enabled, set PA0 as ADC1_IN1 (single-ended) and PB5 as output, and use this `main.c`.
+
+## Two-zone version (not yet tested)
+
+`firmware/main_2_zonas.c` was rewritten from `main.c`. Sensors on PA0 (A0) and PA1 (A1); LEDs on PB5 (D4) and PB4 (D5).
+
+## Limitations and next steps
+
+- Test and calibrate the two-zone version on the board.
+- Capture short pulses (ADC with DMA or Analog Watchdog), since there is currently a 10 ms interval between readings.
+- Keep the alarm active until a manual reset.
+- Validate under real operating conditions.
