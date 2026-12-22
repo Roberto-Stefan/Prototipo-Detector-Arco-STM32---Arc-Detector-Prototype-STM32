@@ -19,7 +19,7 @@ Vídeo: *(cole o link aqui)*
 
 ## Protótipo
 
-| Fibra no Componente | Montagem em Protoboard |
+| Fibra Óptica no Componente | Montagem em Protoboard |
 |---|---|
 | ![Posicionamento da fibra óptica no componente](images/fibra-no-componente.png) | ![Montagem em protoboard com a NUCLEO-G474RE](images/montagem-protoboard.png) |
 
