@@ -142,3 +142,6 @@ The `firmware/main.c` file uses ST's HAL and BSP. It is not the complete project
 - Capture short pulses (ADC with DMA or Analog Watchdog), since there is currently a 10 ms interval between readings.
 - Keep the alarm active until a manual reset.
 - Validate under real operating conditions.
+
+### Author
+Roberto L. Stefan — Electrical Engineer
