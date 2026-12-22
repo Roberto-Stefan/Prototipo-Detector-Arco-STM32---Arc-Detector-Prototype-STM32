@@ -12,7 +12,7 @@ Vídeo: *(cole o link aqui)*
 
 ## Protótipo
 
-| Fibra no componente | Montagem em protoboard |
+| Fibra no Componente | Montagem em Protoboard |
 |---|---|
 | ![Posicionamento da fibra óptica no componente](images/fibra-no-componente.png) | ![Montagem em protoboard com a NUCLEO-G474RE](images/montagem-protoboard.png) |
 
@@ -82,7 +82,7 @@ Video: *(paste the link here)*
 
 ## Prototype
 
-| Fiber on the component | Breadboard assembly |
+| Fiber on the Component | Breadboard Assembly |
 |---|---|
 | ![Optical fiber placement on the component](images/fibra-no-componente.png) | ![Breadboard assembly with the NUCLEO-G474RE](images/montagem-protoboard.png) |
 
