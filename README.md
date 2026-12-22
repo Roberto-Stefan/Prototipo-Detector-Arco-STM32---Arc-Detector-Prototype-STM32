@@ -1,4 +1,4 @@
-# Detecção de faíscas e arcos elétricos com fibra óptica e STM32
+# Detecção de Faíscas e Arcos Elétricos com Fibra Óptica e STM32
 
 🇺🇸 [English version](#english-version)
 
