@@ -79,6 +79,7 @@ Roberto L. Stefan - Engenheiro Eletricista
 
 ---
 
+
 ## English version
 
 # Electric Spark and Arc Detection Using Optical Fiber and STM32
