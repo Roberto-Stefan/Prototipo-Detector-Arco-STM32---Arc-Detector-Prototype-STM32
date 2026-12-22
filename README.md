@@ -5,7 +5,7 @@
 [![Platform Arduino](https://img.shields.io/badge/Platform-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
 [![Language C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Platform KiCad](https://img.shields.io/badge/Platform-KiCad-314CB6?style=for-the-badge&logo=kicad&logoColor=white)](https://www.kicad.org/)
-[![Demo YouTube](https://img.shields.io/badge/DEMO-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/yUFJBEn5TWg?feature=share)
+[![Demo YouTube](https://img.shields.io/badge/DEMO-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/aNd3oAMNutY)
 
 🇺🇸 [English version](#english-version)
 
@@ -15,7 +15,7 @@ Protótipo experimental que detecta a luz de faíscas e arcos em painéis elétr
 
 ## Demonstração
 
-Vídeo: *(cole o link aqui)*
+Vídeo: *(https://youtube.com/shorts/aNd3oAMNutY)*
 
 ## Protótipo
 
@@ -85,7 +85,7 @@ Experimental prototype that detects light from sparks and arcs in electrical pan
 
 ## Demonstration
 
-Video: *(paste the link here)*
+Video: *(https://youtube.com/shorts/aNd3oAMNutY)*
 
 ## Prototype
 
